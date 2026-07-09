@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- linkingswiperjscss -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Boldonse&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nosifer&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+
+    <nav>
+
+<h1 class="nav_h1"><a href="#"><span class="navh1_span">C</span>OOL</a></h1>
+
+        <ul class="nav_ul">
+            <li>
+                
+            </li>
+            <li><a href="#">Biz haqimizda</a></li>
+            <li><a href="#">Things</a></li>
+            <li><a href="#">Aksiya</a></li>
+            <li><a href="#">Kontakti</a></li>
+        </ul>
+
+
+        <div class="icons">
+    <button id="theme_btn">
+        🌙 Dark
+    </button>
+</div>
+
+    </nav>
+
+
+
+    <header>
+        <div class="slider-container swiper">
+            <!--slide list items-->
+            <div class="slider-wrapper swiper-wrapper">
+                <div class="slider-item swiper-slide">
+                    <div class="slider-content">
+                        <h3 class="slider-subtitle">Slide 01</h3>
+                        <h2 class="slider-title">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident,
+                            maxime.</h2>
+                        <p class="slider-description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor,
+                            nobis. Reiciendis
+                            eius non doloribus consequatur, excepturi repudiandae veritatis dolore odit.</p>
+                        <a href="#" class="slider-button"><span>Learn More</span></a>
+                    </div>
+                </div>
+
+                <div class="slider-item swiper-slide">
+                    <div class="slider-content">
+                        <h3 class="slider-subtitle">Slide 02</h3>
+                        <h2 class="slider-title">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident,
+                            maxime.</h2>
+                        <p class="slider-description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor,
+                            nobis. Reiciendis
+                            eius non doloribus consequatur, excepturi repudiandae veritatis dolore odit.</p>
+                        <a href="#" class="slider-button"><span>Learn More</span></a>
+                    </div>
+                </div>
+
+                <div class="slider-item swiper-slide">
+                    <div class="slider-content">
+                        <h3 class="slider-subtitle">Slide 03</h3>
+                        <h2 class="slider-title">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident,
+                            maxime.</h2>
+                        <p class="slider-description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor,
+                            nobis. Reiciendis
+                            eius non doloribus consequatur, excepturi repudiandae veritatis dolore odit.</p>
+                        <a href="#" class="slider-button"><span>Learn More</span></a>
+                    </div>
+                </div>
+
+
+                <div class="slider-item swiper-slide">
+                    <div class="slider-content">
+                        <h3 class="slider-subtitle">Slide 04</h3>
+                        <h2 class="slider-title">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident,
+                            maxime.</h2>
+                        <p class="slider-description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor,
+                            nobis. Reiciendis
+                            eius non doloribus consequatur, excepturi repudiandae veritatis dolore odit.</p>
+                        <a href="#" class="slider-button"><span>Learn More</span></a>
+                    </div>
+                </div>
+
+
+                <div class="slider-item swiper-slide">
+                    <div class="slider-content">
+                        <h3 class="slider-subtitle">Slide 05</h3>
+                        <h2 class="slider-title">Lorem ipsum dolor sit amet consectetur adipisicing elit. Provident,
+                            maxime.</h2>
+                        <p class="slider-description">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolor,
+                            nobis. Reiciendis
+                            eius non doloribus consequatur, excepturi repudiandae veritatis dolore odit.</p>
+                        <a href="#" class="slider-button"><span>Learn More</span></a>
+                    </div>
+                </div>
+            </div>
+            <!--slide pagination-->
+            <div class="slider-controls">
+                <ul class="slider-pagination">
+                    <div class="slider-indicator">
+
+                    </div>
+                    <div class="slider-tab">Lorem, ipsum dolor.</div>
+                    <div class="slider-tab">Lorem, ipsum wooow.</div>
+                    <div class="slider-tab">Lorem, ipsum mmmmm.</div>
+                    <div class="slider-tab">Lorem, ipsum dddd.</div>
+                    <div class="slider-tab">Lorem, ipsum axaxaxaa.</div>
+                </ul>
+            </div>
+
+
+        </div>
+
+
+        <div class="big_box">
+
+
+                      <h1>Tovar</h1>
+
+<input type="text" id="search" placeholder="Mahsulotni qidiring">
+
+<div class="container" id="product_list"></div>
+
+<div class="total">
+    Jami summa: <span id="total_price">0</span>$
+</div>
+
+
+    </header>
+
+
+
+
+    <div class="section_two">
+
+
+            <div class="section_smoll">
+                <div class="section_smoller blue" >
+                         <p><i class='bx bx-car' ></i></p>
+                </div>
+
+                <strong>Bepul yetkazib berish</strong>
+                <p>500 000 somdan yuqori <br>
+                    buyurtmalar uchun
+                </p>
+
+            </div>
+
+
+            <div class="section_smoll">
+                <div class="section_smoller blue" >
+                     <p><i class='bx bx-time-five' ></i></p>
+                </div>
+
+                <strong>Bepul yetkazib berish</strong>
+                <p>500 000 somdan yuqori <br>
+                    buyurtmalar uchun
+                </p>
+
+            </div>
+
+            <div class="section_smoll">
+                <div class="section_smoller blue" >
+                      <p><i class='bx bx-credit-card-alt' ></i></p>
+                </div>
+
+                <strong>Bepul yetkazib berish</strong>
+                <p>500 000 somdan yuqori <br>
+                    buyurtmalar uchun
+                </p>
+
+            </div>
+
+            <div class="section_smoll">
+                <div class="section_smoller blue" >
+                       <p><i class='bx bx-like bx-flip-horizontal' ></i></p>
+                </div>
+
+                <strong>Bepul yetkazib berish</strong>
+                <p>500 000 somdan yuqori <br>
+                    buyurtmalar uchun
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+                              <h1 class="imgsh1">Aksiya</h1>
+        <div class="bigimgs">
+            <div class="smollimgs"><img src="img10.jpg" alt="" height="300px" width="300px"></div>
+            <div class="smollimgs"><img src="img11.jpg" alt="" height="300px" width="300px"></div>
+            <div class="smollimgs"><img src="img12.jpg" alt="" height="300px" width="300px"></div>
+            <div class="smollimgs"><img src="img13.jpg" alt="" height="300px" width="300px"></div>
+        </div>
+
+
+
+    </section>
+
+
+    <footer>
+
+        <div class="footer_main">
+            <div class="footer_main_one">
+                <strong>COOLSTORE</strong>
+                <p>Zamonaviy erkaklar uchun kiyimlar dokoni. <br>
+                    Sizning uslubingiz - bizning gururimiz.
+                </p>
+
+                <div class="footer_icons">
+                      <p><i class='bx bxl-instagram bx-flip-horizontal' ></i></p>
+                      <p><i class='bx bxl-telegram bx-flip-horizontal' ></i></p>
+                      <p><i class='bx bxl-facebook bx-flip-horizontal' ></i></p>
+                </div>
+            </div>
+
+            <div class="footer_main_two">
+                <div class="remember">
+                    <strong>Kompaniya</strong> <br>
+                    <p>Biz haqimizda</p><br>
+                    <p>Yangiliklar</p><br>
+                    <p>Karyera</p><br>
+                    <p>AAloqa</p><br>
+                </div>
+
+                <div class="remember">
+                    <strong>Yiradam</strong> <br>
+                    <p> Yetkazib berish</p><br>
+                    <p>Qaytarish</p><br>
+                    <p>Tolov usullari</p><br>
+                    <p>FAQ</p><br>
+                </div>
+
+                <div class="remember">
+                    <strong>Katolog</strong> <br>
+                    <p>Futbolkalar</p><br>
+                    <p>Kooftalar</p><br>
+                    <p>Shimlar</p><br>
+                    <p>Kurtkalar</p><br>
+                    <p>Aksessuarlar</p><br>
+                </div>
+
+            </div>
+
+        </div>
+
+        
+
+
+        <div class="footer_two blue">
+            <p>@2024 COOLSTORE Barcha huquqlar himoyalangan.</p>
+        </div>
+
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
